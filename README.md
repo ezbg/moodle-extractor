@@ -1,5 +1,10 @@
-# Moodle Extractor
+<div align="center">
+  <picture><source media="(max-width: 600px)" srcset="assets/readme/banner-mobile.svg"><img src="assets/readme/banner.svg" alt="Moodle Extractor: Extraire des données de Moodle" width="100%"></picture>
+</div>
 
-Projet d’extraction de données Moodle. Les ressources concernées et le format de sortie restent à documenter.
+<br>
 
-> **État du dépôt** · La branche principale contient uniquement cette présentation. Aucun programme à installer ou à exécuter n’y est publié.
+<p align="center">
+  <b>Pas encore de code ici.</b><br>
+  Ce dépôt contient seulement cette présentation, il n’y a rien à installer.
+</p>
